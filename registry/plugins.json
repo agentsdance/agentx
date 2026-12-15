@@ -6,7 +6,29 @@
       "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design",
       "version": "1.0.0",
       "author": "Anthropic",
-      "components": ["skills"]
+      "components": [
+        "skills"
+      ]
+    },
+    {
+      "name": "ib-keyan-engine",
+      "description": "Feasibility study drafting aligned to NDRC 2023 outline with six-table investment model and IC memo",
+      "source": "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-ib-keyan",
+      "version": "1.0.0",
+      "author": "\u8bcd\u5143\u5f00\u7269",
+      "components": [
+        "skills"
+      ]
+    },
+    {
+      "name": "bp-elite-kit",
+      "description": "Business plan kit with 12-slide pitch deck generator, financial model, data-room checklist and investor Q&A",
+      "source": "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-bp-elite",
+      "version": "1.0.0",
+      "author": "\u8bcd\u5143\u5f00\u7269",
+      "components": [
+        "skills"
+      ]
     }
   ]
 }
